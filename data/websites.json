@@ -14237,5 +14237,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "BestEOR.co",
+    "domain": "https://besteor.co/",
+    "description": "Independent Employer of Record (EOR) and global payroll cost comparison platform covering 139 countries and 63 providers, with primary-source statutory employer contribution rates, entity-ownership data, 2027 US hiring corridor guides, and a free read-only MCP server.",
+    "llmsTxtUrl": "https://besteor.co/llms.txt",
+    "llmsFullTxtUrl": "https://besteor.co/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=besteor.co&sz=128",
+    "publishedAt": "2026-12-14"
   }
 ]
